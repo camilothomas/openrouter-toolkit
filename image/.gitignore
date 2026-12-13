@@ -1,0 +1,12 @@
+# secrets
+.env
+.env.*
+config.json
+*.key
+
+# generated images
+outputs/
+
+# python
+__pycache__/
+*.pyc
