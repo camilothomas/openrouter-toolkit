@@ -1,0 +1,6 @@
+# generated videos
+outputs/
+
+# python
+__pycache__/
+*.pyc

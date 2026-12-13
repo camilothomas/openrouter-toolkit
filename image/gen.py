@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Dispatcher: python gen.py <model> "prompt" [flags]
 
-Models: krea2 | krea-k3-edit | seedream-4.5 | flux-2-pro
+Models: krea2 | krea-k3-edit | seedream-4.5 | flux-2-pro | grok-imagine
 """
 import sys
 
 import flux2_pro
+import grok_imagine
 import krea2
 import krea_k3_edit
 import seedream45
@@ -15,6 +16,7 @@ MODELS = {
     "krea-k3-edit": (krea_k3_edit, ["krea-k3-edit", "k3-edit", "krea-edit", "k3"]),
     "seedream-4.5": (seedream45, ["seedream-4.5", "seedream", "seedream45"]),
     "flux-2-pro": (flux2_pro, ["flux-2-pro", "flux2-pro", "flux", "flux.2-pro"]),
+    "grok-imagine": (grok_imagine, ["grok-imagine", "grok", "grok-imagine-image", "grok-imagine-edit"]),
 }
 ALIASES = {alias: mod for mod, aliases in MODELS.values() for alias in aliases}
 

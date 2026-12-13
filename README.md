@@ -19,9 +19,10 @@ Chat-app plugins are convenient, but they live inside one app. These scripts exp
 
 | Folder | What it does |
 |---|---|
-| [`image/`](image/) | Image generation and multi-reference editing: Krea 2, Krea K3 Edit, Seedream 4.5, FLUX.2 Pro |
+| [`image/`](image/) | Image generation and multi-reference editing: Krea 2, Krea K3 Edit, Seedream 4.5, FLUX.2 Pro, Grok Imagine |
+| [`video/`](video/) | Video generation (text-to-video and image-to-video): Grok Imagine Video 1.5 |
 
-More capabilities (video, text/LLM) can be added as sibling folders following the same conventions.
+More capabilities (text/LLM) can be added as sibling folders following the same conventions.
 
 ## Quick start
 
